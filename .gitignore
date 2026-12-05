@@ -1,0 +1,6 @@
+lerobot_examples/
+outputs/
+wandb/
+*.pt
+*.safetensors
+__pycache__/
